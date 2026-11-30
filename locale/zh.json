@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "pwn.hust.college 技能",
+    "description": "内置 `pwnhustcollege` 技能：通过平台 API 启动授权题目，SSH 进入容器侦察，编写 pwntools 利用并通过 API 提交 flag。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+# Bundle layer for the pwn.hust.college skill plugin. A profile patch can
+# target the `pwnhustcollege` row id to override this entry later.
+- insert:
+    - id: pwnhustcollege
+      name: '@hust-open-atom-club/dsh-plugin-pwnhustcollege'

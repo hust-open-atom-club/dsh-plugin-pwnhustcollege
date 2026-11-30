@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "pwn.hust.college skill",
+    "description": "Ships the `pwnhustcollege` skill: start an authorized challenge through the platform API, SSH into its container, run reconnaissance, build a pwntools exploit, and submit the flag through the platform API.",
+    "detail": "docs/DETAIL.md"
+  }
+}

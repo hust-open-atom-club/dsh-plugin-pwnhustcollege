@@ -1,0 +1,53 @@
+{
+  "name": "@hust-open-atom-club/dsh-plugin-pwnhustcollege",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin that registers the pwn.hust.college skill: start authorized challenges through the platform API, analyze them over SSH, and submit flags.",
+  "license": "GPL-3.0-only",
+  "author": "HUST OpenAtom Club",
+  "homepage": "https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hust-open-atom-club/dsh-plugin-pwnhustcollege/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "agent-plugin",
+    "skill",
+    "pwn",
+    "ctf",
+    "pwn-college"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "assets",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
