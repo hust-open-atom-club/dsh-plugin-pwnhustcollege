@@ -8,7 +8,7 @@ Registers the `pwnhustcollege` skill, which automates authorized binary-exploita
 - **Phase 1 — connect and recon.** Reads `/challenge/DESCRIPTION.md`, resolves the verification program path, and runs the bundled reconnaissance script (`scripts/recon.sh`).
 - **Phase 2 — analyze.** Classifies the vulnerability against `references/pwn-patterns.md` and pauses for confirmation before writing an exploit.
 - **Phase 3 — exploit.** Generates a pwntools script from `scripts/exploit_template.py` and runs it inside the container.
-- **Phase 4 — submit.** Submits the flag with the numeric `challenge_id` through the platform API.
+- **Phase 4 — submit and clean up.** Submits the flag with the numeric `challenge_id` through the platform API, removes the files it copied into `/home/hacker` while the session is still running, and stops the container with `stop_challenge` (`DELETE /pwncollege_api/v1/docker`).
 
 ## Requirements
 
@@ -19,5 +19,5 @@ Registers the `pwnhustcollege` skill, which automates authorized binary-exploita
 ## Limitations
 
 - The platform keeps one container per account: starting a challenge replaces the running one. `/home/hacker` persists across challenges.
-- There is no API to stop a container; it is replaced by the next start or expires on its own.
+- A container can be stopped explicitly with `stop_challenge` (`DELETE /pwncollege_api/v1/docker`), which removes it immediately and keeps `/home/hacker`; the call is idempotent. Without it the container is replaced by the next start or expires after roughly six hours of idling.
 - The skill only targets pwn.hust.college; it does not analyze arbitrary binaries you point it at.

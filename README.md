@@ -31,7 +31,8 @@ Ask the agent for help on an authorized pwn.hust.college challenge. The skill wa
 1. selecting the dojo/module/challenge and starting the container through the platform API;
 2. reading `/challenge/DESCRIPTION.md` over SSH and running the bundled reconnaissance script;
 3. confirming the exploit strategy with you before writing code;
-4. submitting the flag with the numeric `challenge_id`.
+4. submitting the flag with the numeric `challenge_id`;
+5. removing the files it left in `/home/hacker` and stopping the container with `stop_challenge` (`DELETE /pwncollege_api/v1/docker`).
 
 You need a platform API token (`https://pwn.cse.hust.edu.cn/settings#tokens`) and an SSH key uploaded to your account; the skill explains both.
 
