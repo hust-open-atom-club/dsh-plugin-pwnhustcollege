@@ -1,6 +1,6 @@
 {
   "name": "@hust-open-atom-club/dsh-plugin-pwnhustcollege",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "DeepSeek Harness plugin that registers the pwn.hust.college skill: start authorized challenges through the platform API, analyze them over SSH, and submit flags.",
   "license": "GPL-3.0-only",
   "author": "HUST OpenAtom Club",
